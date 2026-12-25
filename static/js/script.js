@@ -5,30 +5,38 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // 1. Mobile Navigation Toggle
     if (menuToggle && navigation) {
-        menuToggle.addEventListener("click", () => {
+        const closeNav = () => {
+            navigation.classList.remove("active");
+            menuToggle.classList.remove("open");
+            menuToggle.setAttribute("aria-expanded", "false");
+        };
+
+        menuToggle.addEventListener("click", (e) => {
+            e.stopPropagation();
             const isOpen = navigation.classList.toggle("active");
             menuToggle.classList.toggle("open", isOpen);
-            menuToggle.setAttribute("aria-expanded", isOpen);
+            menuToggle.setAttribute("aria-expanded", String(isOpen));
         });
 
-        navigation.querySelectorAll("a").forEach(link => {
-            link.addEventListener("click", () => {
-                navigation.classList.remove("active");
-                menuToggle.classList.remove("open");
-                menuToggle.setAttribute("aria-expanded", "false");
-            });
+        navigation.querySelectorAll("a").forEach((link) => {
+            link.addEventListener("click", closeNav);
+        });
+
+        document.addEventListener("click", (e) => {
+            if (!navigation.contains(e.target) && !menuToggle.contains(e.target)) {
+                closeNav();
+            }
         });
     }
 
     // 2. Subtle Header Elevation on Scroll
     if (header) {
-        window.addEventListener("scroll", () => {
-            if (window.scrollY > 20) {
-                header.style.boxShadow = "0 6px 24px rgba(17, 42, 36, 0.08)";
-            } else {
-                header.style.boxShadow = "none";
-            }
-        });
+        const updateHeaderShadow = () => {
+            header.style.boxShadow =
+                window.scrollY > 20 ? "0 6px 24px rgba(17, 42, 36, 0.08)" : "none";
+        };
+        updateHeaderShadow();
+        window.addEventListener("scroll", updateHeaderShadow, { passive: true });
     }
 
     // 3. Live Brand Search & Category Filter (Products Page)
@@ -45,12 +53,16 @@ document.addEventListener("DOMContentLoaded", () => {
             let visibleCount = 0;
 
             cards.forEach((card) => {
-                const name = card.dataset.name || "";
-                const category = card.dataset.category || "";
-                const desc = card.dataset.desc || "";
+                const name = (card.dataset.name || "").toLowerCase();
+                const category = (card.dataset.category || "").toLowerCase().trim();
+                const desc = (card.dataset.desc || "").toLowerCase();
 
                 const matchesCategory = activeCategory === "all" || category === activeCategory;
-                const matchesSearch = name.includes(query) || category.includes(query) || desc.includes(query);
+                const matchesSearch =
+                    !query ||
+                    name.includes(query) ||
+                    category.includes(query) ||
+                    desc.includes(query);
 
                 if (matchesCategory && matchesSearch) {
                     card.style.display = "flex";
@@ -73,9 +85,11 @@ document.addEventListener("DOMContentLoaded", () => {
             btn.addEventListener("click", () => {
                 filterButtons.forEach((b) => b.classList.remove("active"));
                 btn.classList.add("active");
-                activeCategory = btn.dataset.filter;
+                activeCategory = (btn.dataset.filter || "all").toLowerCase().trim();
                 filterBrands();
             });
         });
+
+        filterBrands();
     }
 });
