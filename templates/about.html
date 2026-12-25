@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Rajeswari General Stores</title>
+    <meta name="description" content="Discover Rajeswari General Stores in Bobbili – your trusted destination for wholesale and retail shopping.">
+
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='images/logo.png') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Top Festive Announcement Bar -->
+    <div class="festival-bar">
+        <div class="container festival-inner">
+            <span class="kite-badge">🪁</span>
+            <span class="festive-telugu">✨ భోగి, మకర సంక్రాంతి & కనుమ శుభాకాంక్షలు ✨</span>
+            <span class="divider">|</span>
+            <span>Happy Sankranti from Rajeswari General Stores — Bobbili</span>
+            <span class="kite-badge">🌾</span>
+        </div>
+    </div>
+
+    <!-- Glassmorphic Sticky Header -->
+    <header class="header">
+        <div class="container header-content">
+            <a href="/" class="logo">
+                <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Rajeswari General Stores" class="logo-img">
+                <div class="logo-text">
+                    <strong>RAJESWARI</strong>
+                    <small>GENERAL STORES</small>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="navigation" id="navigation">
+                <a href="/">Home</a>
+                <a href="/about" class="active">About Us</a>
+                <a href="/products">Our Brands</a>
+                <a href="/contact" class="nav-cta">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Editorial Hero Banner -->
+    <section class="page-banner">
+        <div class="banner-overlay"></div>
+        <div class="container banner-content">
+            <span class="section-tag light">EST. IN BOBBILI • OUR STORY</span>
+            <h1>More Than a Store,<br><em>A Tradition of Trust</em></h1>
+            <div class="banner-pillars">
+                <span>Quality</span>
+                <span class="dot">•</span>
+                <span>Integrity</span>
+                <span class="dot">•</span>
+                <span>Togetherness</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main About Split Section -->
+    <section class="about-section section-padding">
+        <div class="container">
+            <div class="about-grid">
+                
+                <div class="about-text">
+                    <span class="section-tag">WELCOME TO OUR STORE</span>
+                    <h2>A Legacy of Quality & Everyday Convenience</h2>
+                    <div class="gold-line"></div>
+
+                    <p class="lead-text">
+                        Welcome to <strong>Rajeswari General Stores</strong>, your trusted destination for everyday essentials in the heart of Bobbili.
+                    </p>
+
+                    <p>
+                        Built on the enduring values of honesty and customer satisfaction, we bring together a carefully curated range of household and commercial products to serve families, local retailers, and businesses.
+                    </p>
+
+                    <p>
+                        Located in <strong>Gowdu Street, Bobbili</strong>, we bridge the gap between bulk wholesale efficiency and warm, personalized retail service.
+                    </p>
+
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <strong>Wholesale</strong>
+                            <span>Bulk Supply for Retailers</span>
+                        </div>
+                        <div class="highlight-divider"></div>
+                        <div class="highlight-item">
+                            <strong>Retail</strong>
+                            <span>Everyday Family Needs</span>
+                        </div>
+                    </div>
+
+                    <a href="/products" class="btn-primary">
+                        <span>Explore Our Collection</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+
+                <div class="about-image-wrapper">
+                    <div class="image-accent-frame"></div>
+                    <img src="{{ url_for('static', filename='images/shop-banner.jpg') }}" alt="Rajeswari General Stores">
+                    <div class="floating-badge">
+                        <span class="badge-icon">❖</span>
+                        <div>
+                            <strong>Gowdu Street</strong>
+                            <small>Bobbili, Andhra Pradesh</small>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Pull-Quote / Philosophy Section -->
+    <section class="about-story">
+        <div class="container story-box">
+            <span class="section-tag">OUR PHILOSOPHY</span>
+            <blockquote>
+                “A great store is not merely defined by the shelves it fills, but by the lasting relationships and trust it builds with every family it serves.”
+            </blockquote>
+            <p class="story-subtext">
+                From daily kitchen staples and home care to sacred devotional essentials, every item is selected with care and fair pricing.
+            </p>
+        </div>
+    </section>
+
+    <!-- Core Values Grid -->
+    <section class="about-values-section section-padding">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-tag">WHAT MATTERS TO US</span>
+                <h2>Our Core Values</h2>
+                <p>The four pillars that guide every interaction at our counter.</p>
+            </div>
+
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="card-num">01</div>
+                    <div class="card-icon">✦</div>
+                    <h3>Uncompromised Quality</h3>
+                    <p>Genuine products sourced directly from recognized, trusted brands across all everyday categories.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="card-num">02</div>
+                    <div class="card-icon">❖</div>
+                    <h3>Generational Trust</h3>
+                    <p>Transparent pricing, honest weights, and dependable service that keeps families returning.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="card-num">03</div>
+                    <div class="card-icon">◈</div>
+                    <h3>Dual Convenience</h3>
+                    <p>Seamless wholesale distribution and retail shopping brought together under a single roof.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="card-num">04</div>
+                    <div class="card-icon">❂</div>
+                    <h3>Warm Hospitality</h3>
+                    <p>Attentive, respectful assistance ensuring every visitor feels valued and well-served.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curated Categories -->
+    <section class="about-categories section-padding">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-tag">OUR COLLECTION</span>
+                <h2>What We Offer</h2>
+                <p>Essential categories curated for modern homes and local businesses.</p>
+            </div>
+
+            <div class="category-grid">
+                <div class="category-card">
+                    <div class="cat-icon">🧹</div>
+                    <h3>Home Care</h3>
+                    <p>Floor cleaners, disinfectants, and daily household hygiene essentials.</p>
+                </div>
+
+                <div class="category-card">
+                    <div class="cat-icon">🌶️</div>
+                    <h3>Food & Spices</h3>
+                    <p>Aromatic masalas, pure honey, and refreshing tea selections.</p>
+                </div>
+
+                <div class="category-card">
+                    <div class="cat-icon">🪔</div>
+                    <h3>Devotional Essentials</h3>
+                    <p>Fragrant agarbatti, dhoop, and traditional pooja necessities.</p>
+                </div>
+
+                <div class="category-card">
+                    <div class="cat-icon">🌸</div>
+                    <h3>Personal & Baby Care</h3>
+                    <p>Gentle baby diapers, wipes, and trusted adult care products.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Luxury CTA Banner -->
+    <section class="about-cta">
+        <div class="container cta-inner">
+            <span class="section-tag light">WHOLESALE & RETAIL</span>
+            <h2>All Your Everyday Needs,<br>Under One Roof.</h2>
+            <p>Visit us in Bobbili or reach out directly for bulk wholesale inquiries and orders.</p>
+            <div class="cta-buttons">
+                <a href="/contact" class="btn-gold">Get In Touch →</a>
+                <a href="/products" class="btn-outline-light">Browse Catalog</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Structured Multi-Column Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo footer-logo">
+                        <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Rajeswari General Stores" class="logo-img">
+                        <div class="logo-text">
+                            <strong>RAJESWARI</strong>
+                            <small>GENERAL STORES</small>
+                        </div>
+                    </div>
+                    <p class="footer-desc">
+                        Serving Bobbili with trusted wholesale and retail distribution of everyday household, food, and devotional essentials.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="/">Home</a>
+                    <a href="/about">About Us</a>
+                    <a href="/products">Our Brands</a>
+                    <a href="/contact">Contact Us</a>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Store Details</h4>
+                    <p><strong>Proprietor:</strong> {{ shop.proprietor }}</p>
+                    <p><strong>Address:</strong> {{ shop.address }}</p>
+                    <p><strong>Phone:</strong> {{ shop.phone }}</p>
+                    <p><strong>Email:</strong> {{ shop.email }}</p>
+                    <span class="gst-badge">GSTIN: {{ shop.gstin }}</span>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Rajeswari General Stores. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a class="whatsapp-float" href="https://wa.me{{ shop.whatsapp }}" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+        <span>Chat With Us</span>
+    </a>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

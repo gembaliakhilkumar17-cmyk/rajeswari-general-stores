@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Rajeswari General Stores</title>
+    <meta name="description" content="Get in touch with Rajeswari General Stores in Gowdu Street, Bobbili for wholesale and retail inquiries.">
+
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='images/logo.png') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Top Festive Announcement Bar -->
+    <div class="festival-bar">
+        <div class="container festival-inner">
+            <span class="kite-badge">🪁</span>
+            <span class="festive-telugu">✨ భోగి, మకర సంక్రాంతి & కనుమ శుభాకాంక్షలు ✨</span>
+            <span class="divider">|</span>
+            <span>Happy Sankranti from Rajeswari General Stores — Bobbili</span>
+            <span class="kite-badge">🌾</span>
+        </div>
+    </div>
+
+    <!-- Glassmorphic Sticky Header -->
+    <header class="header">
+        <div class="container header-content">
+            <a href="/" class="logo">
+                <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Rajeswari General Stores" class="logo-img">
+                <div class="logo-text">
+                    <strong>RAJESWARI</strong>
+                    <small>GENERAL STORES</small>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="navigation" id="navigation">
+                <a href="/">Home</a>
+                <a href="/about">About Us</a>
+                <a href="/products">Our Brands</a>
+                <a href="/contact" class="active nav-cta">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Editorial Hero Banner -->
+    <section class="page-banner">
+        <div class="container banner-content">
+            <span class="section-tag light">GET IN TOUCH</span>
+            <h1>Contact <em>Our Store</em></h1>
+            <div class="banner-pillars">
+                <span>Wholesale</span>
+                <span class="dot">•</span>
+                <span>Retail</span>
+                <span class="dot">•</span>
+                <span>Customer Support</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Details Grid -->
+    <section class="contact-section section-padding">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-tag">REACH OUT</span>
+                <h2>We Are Happy to Assist You</h2>
+                <p>Visit our store in Bobbili or reach out via phone, email, or WhatsApp.</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Address Card -->
+                <div class="contact-card">
+                    <div class="contact-icon">⌖</div>
+                    <h3>Our Address</h3>
+                    <p>{{ shop.address }}</p>
+                    <a href="#store-map" class="contact-link">View on Map ↓</a>
+                </div>
+
+                <!-- Phone Card -->
+                <div class="contact-card">
+                    <div class="contact-icon">☎</div>
+                    <h3>Phone Number</h3>
+                    <p>{{ shop.phone }}</p>
+                    <a href="tel:{{ shop.phone }}" class="contact-link">Call Us Now →</a>
+                </div>
+
+                <!-- Email Card -->
+                <div class="contact-card">
+                    <div class="contact-icon">✉</div>
+                    <h3>Email Address</h3>
+                    <p>{{ shop.email }}</p>
+                    <a href="mailto:{{ shop.email }}" class="contact-link">Send an Email →</a>
+                </div>
+            </div>
+
+            <!-- Wholesale & Retail Concierge Box -->
+            <div class="contact-action-banner">
+                <div class="action-text">
+                    <span class="section-tag light">DIRECT ASSISTANCE</span>
+                    <h2>Wholesale & Retail Enquiries</h2>
+                    <p>Message us directly on WhatsApp for bulk orders, stock availability, and business enquiries.</p>
+                </div>
+                <div class="action-cta">
+                    <a class="btn-gold" href="https://wa.me/{{ shop.whatsapp }}?text=Hello%20Rajeswari%20General%20Stores" target="_blank" rel="noopener noreferrer">
+                        Chat on WhatsApp →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Store Location & Embedded Map -->
+            <div class="map-wrapper" id="store-map">
+                <div class="map-header">
+                    <div>
+                        <span class="section-tag">STORE LOCATION</span>
+                        <h2>Find Our Store</h2>
+                        <p>Visit Rajeswari General Stores, Gowdu Street, Bobbili.</p>
+                    </div>
+                    <a class="btn-primary"
+                       href="https://www.google.com/maps/search/?api=1&query=Rajeswari+General+Stores+Gowdu+Street+Bobbili"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                       Get Directions ↗
+                    </a>
+                </div>
+
+                <div class="map-frame">
+                    <iframe
+                        src="https://maps.google.com/maps?q=Gowdu%20Street%2C%20Bobbili%2C%20Andhra%20Pradesh&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                        width="100%"
+                        height="400"
+                        style="border:0;"
+                        loading="lazy"
+                        allowfullscreen
+                        title="Rajeswari General Stores Location">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Structured Multi-Column Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo footer-logo">
+                        <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Rajeswari General Stores" class="logo-img">
+                        <div class="logo-text">
+                            <strong>RAJESWARI</strong>
+                            <small>GENERAL STORES</small>
+                        </div>
+                    </div>
+                    <p class="footer-desc">
+                        Serving Bobbili with trusted wholesale and retail distribution of everyday household, food, and devotional essentials.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="/">Home</a>
+                    <a href="/about">About Us</a>
+                    <a href="/products">Our Brands</a>
+                    <a href="/contact">Contact Us</a>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Store Details</h4>
+                    <p><strong>Proprietor:</strong> {{ shop.proprietor }}</p>
+                    <p><strong>Address:</strong> {{ shop.address }}</p>
+                    <p><strong>Phone:</strong> {{ shop.phone }}</p>
+                    <p><strong>Email:</strong> {{ shop.email }}</p>
+                    <span class="gst-badge">GSTIN: {{ shop.gstin }}</span>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Rajeswari General Stores. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a class="whatsapp-float" href="https://wa.me/{{ shop.whatsapp }}" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+        <span>Chat With Us</span>
+    </a>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
